@@ -10,4 +10,17 @@ git status
 git log 
 
 
-git restore 
+git restore
+
+git remote -v 
+
+git push origen master 
+
+git remote add origin 
+
+git clone 
+
+git status 
+
+
+git diff  
